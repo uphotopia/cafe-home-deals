@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>개인정보처리방침 · 개인정보 자동 가리기</title>
+<meta name="description" content="안드로이드 앱 「개인정보 자동 가리기」의 개인정보처리방침입니다. 글자 인식과 얼굴 감지를 포함한 모든 사진 처리가 기기 안에서 끝나고, 사진은 서버로 전송되지 않습니다.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://uphotopia.github.io/cafe-home-deals/privacy-privacy-blur.html">
+<style>
+  :root {
+    --bg: #f6f5f2;
+    --card: #ffffff;
+    --ink: #16181c;
+    --ink-2: #454b55;
+    --ink-3: #6d7583;
+    --line: #e7e5e0;
+    --accent: #e8352e;
+    --accent-soft: #fdecea;
+    --teal: #0d8a5f;
+    --radius: 16px;
+    --sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont,
+            "Apple SD Gothic Neo", "Malgun Gothic", "맑은 고딕", system-ui, Roboto,
+            "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 16px;
+    line-height: 1.7;
+    word-break: keep-all;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 20px 72px; }
+  .back {
+    display: inline-block;
+    font-size: 14px;
+    color: var(--ink-3);
+    text-decoration: none;
+    margin-bottom: 18px;
+  }
+  .back:hover { color: var(--accent); }
+  header.hero {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 24px 22px;
+    margin-bottom: 18px;
+  }
+  header.hero .app {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  header.hero .badge {
+    flex: 0 0 auto;
+    width: 46px; height: 46px;
+    border-radius: 13px;
+    background: var(--accent);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -.02em;
+  }
+  header.hero h1 { margin: 0; font-size: 21px; line-height: 1.35; letter-spacing: -.02em; }
+  header.hero .sub { margin: 2px 0 0; font-size: 13.5px; color: var(--ink-3); }
+  .meta {
+    margin: 0;
+    padding: 14px 0 0;
+    border-top: 1px solid var(--line);
+    font-size: 14px;
+    color: var(--ink-2);
+  }
+  .meta b { color: var(--ink); font-weight: 600; }
+  .summary {
+    background: var(--accent-soft);
+    border: 1px solid #f6d5d2;
+    border-radius: var(--radius);
+    padding: 18px 20px;
+    margin: 0 0 22px;
+  }
+  .summary h2 {
+    margin: 0 0 8px;
+    font-size: 15px;
+    color: #b12922;
+    letter-spacing: -.01em;
+  }
+  .summary ul { margin: 0; padding-left: 18px; }
+  .summary li { margin: 3px 0; font-size: 15px; color: #5c1f1a; }
+  section.card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 22px 22px 20px;
+    margin-bottom: 14px;
+  }
+  h2 {
+    margin: 0 0 10px;
+    font-size: 17.5px;
+    letter-spacing: -.02em;
+    line-height: 1.45;
+  }
+  h3 {
+    margin: 18px 0 6px;
+    font-size: 15px;
+    letter-spacing: -.01em;
+    color: var(--ink-2);
+  }
+  p { margin: 0 0 10px; }
+  p:last-child, ul:last-child, table:last-child { margin-bottom: 0; }
+  ul, ol { margin: 0 0 10px; padding-left: 20px; }
+  li { margin: 4px 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 13.5px;
+    background: #f2f1ed;
+    border-radius: 5px;
+    padding: 1px 5px;
+  }
+  a { color: #1f6fe5; text-underline-offset: 2px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14.5px;
+    margin: 8px 0 12px;
+  }
+  caption {
+    text-align: left;
+    font-size: 13.5px;
+    color: var(--ink-3);
+    padding-bottom: 6px;
+  }
+  th, td {
+    border: 1px solid var(--line);
+    padding: 9px 11px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: #faf9f6; font-weight: 600; white-space: nowrap; }
+  .ok { color: var(--teal); font-weight: 600; }
+  footer {
+    margin-top: 22px;
+    font-size: 13.5px;
+    color: var(--ink-3);
+    text-align: center;
+    line-height: 1.8;
+  }
+  footer a { color: var(--ink-3); }
+  @media (max-width: 420px) {
+    .wrap { padding: 20px 14px 56px; }
+    body { font-size: 15.5px; }
+    header.hero, section.card, .summary { padding: 18px 16px; }
+    th, td { padding: 8px 9px; font-size: 14px; }
+    th { white-space: normal; }
+  }
+</style>
+</head>
+<body>
+
+<div class="wrap">
+
+  <a class="back" href="https://uphotopia.github.io/cafe-home-deals/">← 최저가 사이트로 돌아가기</a>
+
+  <header class="hero">
+    <div class="app">
+      <div class="badge" aria-hidden="true">🔒</div>
+      <div>
+        <h1>개인정보 자동 가리기 — 개인정보처리방침</h1>
+        <p class="sub">Android 앱 · 패키지 <code>com.dailyutil.privacyblur</code></p>
+      </div>
+    </div>
+    <p class="meta">
+      <b>시행일</b> 2026년 12월 12일 · <b>버전</b> 1.0 ·
+      <b>문의</b> <a href="mailto:uphotopia@gmail.com">uphotopia@gmail.com</a>
+    </p>
+  </header>
+
+  <div class="summary">
+    <h2>한눈에 보기</h2>
+    <ul>
+      <li><b>사진은 기기 밖으로 나가지 않습니다.</b> 글자 인식(OCR)과 얼굴 감지를 포함한 모든 처리가 기기 안에서 끝납니다.</li>
+      <li><b>앱이 운영하는 서버가 없습니다.</b> 사진·인식 결과를 업로드하는 기능 자체가 없습니다.</li>
+      <li><b>회원가입·로그인이 없습니다.</b> 이름·전화번호·이메일을 묻지 않습니다.</li>
+      <li><b>가린 사진은 이용자가 고른 곳에 사본으로만</b> 저장됩니다. 원본은 그대로 둡니다.</li>
+      <li><b>개인정보를 팔거나 다른 곳에 넘기지 않습니다.</b> 인터넷은 <b>광고를 불러올 때만</b> 씁니다.</li>
+    </ul>
+  </div>
+
+  <section class="card">
+    <h2>1. 이 방침이 적용되는 대상</h2>
+    <p>
+      이 방침은 개인 개발자가 제공하는 안드로이드 앱 <b>「개인정보 자동 가리기」</b>(패키지
+      <code>com.dailyutil.privacyblur</code>, 이하 “앱”)에 적용됩니다. 앱은 사진에서 이름·주민등록번호·
+      연락처·계좌번호 같은 글자와 얼굴을 찾아 모자이크·블러·검은 띠·흰 띠로 가려 주는 앱입니다.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>2. 사진은 100% 온디바이스에서 처리됩니다</h2>
+    <p>
+      앱의 글자 인식과 얼굴 감지는 Google ML Kit의 <b>온디바이스 모델</b>로 처리됩니다.
+      사진과 인식 결과는 <b>이용자 기기 안에서만</b> 쓰이고, 서버로 전송되지 않습니다.
+    </p>
+    <ul>
+      <li>앱에는 사진을 업로드하는 코드가 없습니다. 개발자는 이용자의 사진을 볼 수 없습니다.</li>
+      <li>항공기 모드에서도 앱의 가리기 기능은 그대로 동작합니다(온디바이스 처리이기 때문입니다).</li>
+      <li>온디바이스 모델은 기기에 내려받아 쓰며, 이 내려받기와 광고 요청에만 인터넷을 사용합니다.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>3. 앱이 수집하지 않는 정보</h2>
+    <p>앱은 다음 정보를 <b>요구하지도, 수집하지도, 전송하지도 않습니다.</b></p>
+    <ul>
+      <li>사진 원본과 사진에서 읽어 낸 글자·얼굴 위치</li>
+      <li>이름, 생년월일, 전화번호, 이메일 주소, 주소</li>
+      <li>주소록, 통화·문자 기록, 위치 정보</li>
+      <li>회원 계정, 비밀번호, 결제 카드 정보</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>4. 기기 안에만 저장되는 정보</h2>
+    <table>
+      <caption>기기 안 저장 항목</caption>
+      <thead>
+        <tr><th>항목</th><th>쓰임</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>마지막으로 고른 가리기 방식·감지 항목</td><td>다음에 열 때 설정 유지</td></tr>
+        <tr><td>자동 감지 켜기/끄기, 저장 형식 같은 설정</td><td>같은 방식으로 이어서 쓰기</td></tr>
+        <tr><td>보상형 광고 시청 횟수(하루 무료 저장 횟수)</td><td>하루 첫 저장은 광고 없이, 이후 횟수 관리</td></tr>
+      </tbody>
+    </table>
+    <p>
+      가린 사진은 앱 내부가 아니라 <b>이용자가 고른 위치</b>(사진첩의 새 파일)에 사본으로 저장됩니다.
+      앱을 삭제하면 앱이 만든 설정은 함께 사라지고, 저장한 사진은 이용자가 직접 지우시면 됩니다.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>5. 앱이 요구하는 권한</h2>
+    <table>
+      <caption>권한과 쓰임</caption>
+      <thead>
+        <tr><th>권한</th><th>쓰임</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>사진 선택(Android 사진 선택기)</td><td>이용자가 고른 사진만 앱이 읽습니다. 사진첩 전체를 훑지 않습니다.</td></tr>
+        <tr><td><code>WRITE_EXTERNAL_STORAGE</code>(Android 9 이하만)</td><td>가린 사진을 사진첩에 저장할 때</td></tr>
+        <tr><td><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code></td><td>광고를 불러올 때만</td></tr>
+        <tr><td><code>AD_ID</code>(Google 광고 ID)</td><td>AdMob 광고 제공</td></tr>
+      </tbody>
+    </table>
+    <p>연락처·위치·마이크·통화 기록 권한은 요구하지 않습니다.</p>
+  </section>
+
+  <section class="card">
+    <h2>6. 인터넷을 쓰는 경우와 전송되는 정보</h2>
+    <table>
+      <caption>네트워크 사용 목적</caption>
+      <thead>
+        <tr><th>목적</th><th>상대</th><th>오가는 내용</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>광고 표시</td>
+          <td>Google AdMob</td>
+          <td>광고 요청·표시. Google이 광고 제공을 위해 기기 정보·광고 ID 등을 처리할 수 있음</td>
+        </tr>
+        <tr>
+          <td>글자 인식·얼굴 감지 모델 내려받기</td>
+          <td>Google(ML Kit)</td>
+          <td>기능에 필요한 모델 파일을 내려받음. 사진은 전송하지 않음</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      앱은 이용자의 사진이나 인식 결과를 이 통신에 싣지 않습니다. 다만 인터넷 통신의 특성상
+      사업자에게 접속 시각·IP 주소·기기 종류 같은 기술적 정보가 남을 수 있으며, 이는 각
+      사업자의 방침을 따릅니다. 앱 개발자는 이런 기록을 별도로 수집·보관하지 않습니다.
+    </p>
+    <h3>광고에 관한 안내</h3>
+    <ul>
+      <li>광고는 <b>화면 아래 배너</b>와, 이용자가 직접 누를 때 보는 <b>보상형 광고(추가 저장)</b>가 있습니다.</li>
+      <li>광고 제공은 Google AdMob이 맡으며, Google의 개인정보 처리에 대해서는
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>이 적용됩니다.</li>
+      <li>기기 설정에서 광고 ID를 재설정하거나 맞춤 광고를 끌 수 있습니다(Android 설정 → Google → 광고).</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>7. 제3자 제공·판매</h2>
+    <p>
+      앱은 이용자의 사진과 개인정보를 <b>팔거나, 다른 곳에 넘기거나, 다른 목적으로 제공하지 않습니다.</b>
+      사진을 외부로 보내는 기능 자체가 없습니다. 광고 제공 과정의 정보 처리는 Google이
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">자체 방침</a>에 따라 수행합니다.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>8. 아동의 개인정보</h2>
+    <p>
+      앱은 모든 연령이 이용할 수 있으며, 아동을 포함한 어떤 이용자에게서도 개인정보를
+      수집하지 않습니다. 사진은 기기 안에서만 처리되고 외부로 나가지 않습니다.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>9. 이용자의 권리</h2>
+    <ul>
+      <li>사진은 이용자가 고른 것만 처리되며, 처리 후 앱이 원본을 보관하지 않습니다.</li>
+      <li>기기 설정에서 앱 데이터를 지우면 저장된 설정이 모두 삭제됩니다.</li>
+      <li>가린 사진 파일은 사진첩에서 이용자가 직접 지울 수 있습니다.</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>10. 방침의 변경</h2>
+    <p>
+      앱 기능이나 법령이 바뀌어 이 방침을 고칠 때에는 <b>이 페이지에 바뀐 내용과 시행일을
+      올려</b> 알립니다. 중요한 변경이 있으면 앱 업데이트 안내에도 함께 적습니다.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>11. 문의처</h2>
+    <p>개인정보처리방침이나 앱의 정보 처리에 대해 궁금한 점이 있으시면 아래로 연락해 주세요.</p>
+    <ul>
+      <li>이메일: <a href="mailto:uphotopia@gmail.com">uphotopia@gmail.com</a></li>
+      <li>앱 이름: 개인정보 자동 가리기 (<code>com.dailyutil.privacyblur</code>)</li>
+      <li>개발자: 데일리유틸</li>
+    </ul>
+    <p>확인하는 대로 보통 2~3일 안에 답변드립니다.</p>
+  </section>
+
+  <footer>
+    <p>시행일 2026년 12월 12일 · 최종 개정 2026년 12월 12일</p>
+    <p><a href="https://uphotopia.github.io/cafe-home-deals/">최저가 사이트</a></p>
+  </footer>
+
+</div>
+</body>
+</html>
