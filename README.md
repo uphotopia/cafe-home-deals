@@ -19,7 +19,7 @@ GitHub Pages에서 무료로 호스팅되고, GitHub Actions가 `data/deals.json
 | 섹션 | 수집 방법 | 소분류 |
 | --- | --- | --- |
 | ☕ 카페 사장님 필수템 | `GET /products/search` (키워드 13개) | 컵·뚜껑·홀더 / 빨대·냅킨·소모품 / 원두·우유·시럽 |
-| 🏠 가정 생필품 | `GET /products/search` (키워드 7개) + `GET /products/bestcategories/{1014,1013}` | 휴지·물티슈 / 세제·청소 / 카테고리 베스트 |
+| 🏠 가정 생필품 | `GET /products/search` (키워드 24개) + `GET /products/bestcategories/{1014,1013}` | 휴지·물티슈 / 세제·청소 / 생리대·마스크 / 욕실·세면 / 주방 소모품 / 생활 소모품 / 카테고리 베스트 |
 | 🧺 자취·살림꿀템 | `GET /products/search` (키워드 10개) | 수납·정리 / 주방·살림 / 자취·생활꿀템 |
 | 🧥 가성비 겨울옷 | `GET /products/search` (키워드 9개) | 패딩·아우터 / 이너웨어·상의 / 홈웨어·방한용품 |
 | 🛒 가성비 식료품 | `GET /products/search` (키워드 13개) + `GET /products/bestcategories/1012` | 즉석밥·면류 / 쌀·잡곡 / 생수·음료 / 간편식·밀키트 / 냉동식품·만두 / 견과류·간식 / 카테고리 베스트 |
@@ -31,6 +31,15 @@ GitHub Pages에서 무료로 호스팅되고, GitHub Actions가 `data/deals.json
 각 상품에는 `productId`, `productName`, `productPrice`, `productImage`, `productUrl`(파트너스
 추적 URL 그대로), `isRocket`, `isFreeShipping`, `section`, `subCategory`, `keyword`, `rank`,
 `unitHint`(상품명에서 읽은 용량·수량 표기)가 담깁니다.
+
+### 로켓와우 표시 (2026-12-13 확인)
+
+쿠팡 파트너스 Open API(`/products/search` · `bestcategories` · `goldbox` · `coupangPL`)는
+**로켓와우 회원 전용 할인가(`wowPrice`·`couponPrice`)를 내려주지 않습니다.** 응답 필드는
+`productId`·`productName`·`productPrice`·`productImage`·`productUrl`·`isRocket`·
+`isFreeShipping`·`categoryName`·`keyword`·`rank` 뿐입니다. 그래서 할인율을 계산해 만들지 않고,
+`isRocket`(로켓와우 무료배송 대상)만 카드 가격 줄 안의 아주 작은 `로켓와우` 칩으로 표시합니다.
+숫자(와우가)는 API에서 실제로 받을 수 있게 되기 전까지 표시하지 않습니다.
 
 ## 2. 파일 구성
 

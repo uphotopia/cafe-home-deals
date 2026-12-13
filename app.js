@@ -366,6 +366,14 @@
       var won = document.createElement('span');
       won.textContent = '원';
       price.appendChild(won);
+      // 로켓와우 대상 표시 — API가 회원 전용 할인가를 주지 않아 '대상 여부'만 작은 칩으로 붙인다.
+      if (p.isRocket) {
+        var wow = document.createElement('span');
+        wow.className = 'wow-chip';
+        wow.textContent = '로켓와우';
+        wow.title = '로켓와우 회원이면 배송비 없이 받는 로켓배송 상품이에요. 회원 전용 할인가는 쿠팡 파트너스 API가 제공하지 않아 표시하지 않습니다.';
+        price.appendChild(wow);
+      }
     }
     body.appendChild(price);
 

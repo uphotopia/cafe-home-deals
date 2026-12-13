@@ -119,6 +119,36 @@ SEARCH_SECTIONS = [
                     "위생백 롤백",
                 ],
             ),
+            # 2026-12-13 민희 님 지시: 생리대·마스크·욕실·주방 소모품을 생필품에 함께 담는다.
+            (
+                "생리대·마스크",
+                ["생리대", "KF94 마스크", "덴탈마스크"],
+            ),
+            (
+                "욕실·세면",
+                [
+                    "샴푸 대용량",
+                    "바디워시 대용량",
+                    "치약 칫솔",
+                    "면봉 화장솜",
+                    "핸드워시 손세정제",
+                    "폼클렌징",
+                    "가글 치실",
+                ],
+            ),
+            (
+                "주방 소모품",
+                ["니트릴 위생장갑", "수세미 일회용 행주", "종이호일 식품 랩"],
+            ),
+            (
+                "생활 소모품",
+                [
+                    "물걸레 정전기 청소포",
+                    "곰팡이 제거제 락스",
+                    "탈취제 방향제",
+                    "건전지 AA AAA",
+                ],
+            ),
         ],
     ),
     (
@@ -553,6 +583,11 @@ def normalize_product(raw: dict, section: str, sub_category: str, keyword: str,
             # 섹션 소분류와 무관한 상품(예: 액션캠 검색의 스마트워치)은 제외
             return None
 
+    # 2026-12-13 확인: 쿠팡 파트너스 Open API(/products/search · bestcategories · goldbox · pl)는
+    # 로켓와우 회원 전용 할인가(wowPrice · couponPrice)를 내려주지 않는다. 응답 필드는
+    # productId · productName · productPrice · productImage · productUrl · isRocket ·
+    # isFreeShipping · categoryName · keyword · rank 뿐이다. 그래서 와우 할인율을 계산해
+    # 만들지 않고, 와우 해당 여부(isRocket)만 사이트·앱의 작은 '로켓와우' 칩으로 보여 준다.
     product = {
         "productId": int(product_id),
         "productName": name,
